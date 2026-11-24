@@ -5,6 +5,10 @@ Security research by Elias Hasas ([@zer0d4y5](https://github.com/zer0d4y5)).
 The write-ups are published on the [Brickell Technologies blog](https://brickell-tech.com/blog). This site
 is a link page, and the old post URLs redirect to the matching articles there.
 
+- [Plus One: Extra Kubernetes Groups in Liqo Peering Certificates (GHSA-rcxf-p9vr-pqpq)](https://brickell-tech.com/blog/liqo-csr-extra-groups-ghsa-rcxf-p9vr-pqpq)
+- [Double Booked: Two Pangolin Organizations, One Hostname (GHSA-w92q-9g55-f4r2)](https://brickell-tech.com/blog/pangolin-cross-org-hostname-collision-ghsa-w92q-9g55-f4r2)
+- [Prefix Not Found: Pre-Auth RCE in Kestra Behind a Context Path (GHSA-f9fr-gp36-h528)](https://brickell-tech.com/blog/kestra-context-path-auth-bypass-ghsa-f9fr-gp36-h528)
+- [One Parser Out of Eleven: Unauthenticated XXE in openHAB's Sonos Binding (GHSA-vcqg-wx36-5j6j)](https://brickell-tech.com/blog/openhab-sonos-binding-xxe-ghsa-vcqg-wx36-5j6j)
 - [Bring Your Own State: Immich OAuth Account Takeover (GHSA-7j23-rprg-3g5q)](https://brickell-tech.com/blog/immich-oauth-state-cookie-account-takeover-ghsa-7j23-rprg-3g5q)
 - [CVE-2026-123802: SuperTokens SAML Accepted Assertions Issued to Other Service Providers](https://brickell-tech.com/blog/supertokens-saml-audience-bypass-cve-2026-123802)
 - [CVE-2026-91182: OCM's gRPC Broker Authorized One Cluster and Wrote to Another](https://brickell-tech.com/blog/open-cluster-management-grpc-broker-cve-2026-91182)

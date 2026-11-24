@@ -109,6 +109,54 @@
 
   <h2>Write-ups</h2>
 
+  <a class="post" href="https://brickell-tech.com/blog/liqo-csr-extra-groups-ghsa-rcxf-p9vr-pqpq">
+    <div class="meta">
+      <span class="tag">GHSA-rcxf-p9vr-pqpq</span>
+      <span>Liqo</span>
+      <span class="sev">9.9 Critical (CVSS 3.1)</span>
+      <span>2026-11-23</span>
+    </div>
+    <h3>Plus one: extra Kubernetes groups in Liqo peering certificates</h3>
+    <p>Liqo checked only the first Organization value in a peered consumer's certificate signing request, and Kubernetes turns every Organization value into a group. A consumer could add another tenant's group to its own certificate, or kubeadm:cluster-admins on a kubeadm-built provider.</p>
+    <div class="cred">→ fixed in Liqo v1.3.0 · no CVE yet</div>
+  </a>
+
+  <a class="post" href="https://brickell-tech.com/blog/pangolin-cross-org-hostname-collision-ghsa-w92q-9g55-f4r2">
+    <div class="meta">
+      <span class="tag">GHSA-w92q-9g55-f4r2</span>
+      <span>Pangolin</span>
+      <span class="sev">8.2 High (CVSS 3.1)</span>
+      <span>2026-11-19</span>
+    </div>
+    <h3>Double booked: two Pangolin organizations, one hostname</h3>
+    <p>Pangolin's hostname uniqueness check had its two branches swapped, so an HTTP resource was only compared against AI inference resources. Any user who could create an organization could put a resource on a hostname another organization already used.</p>
+    <div class="cred">→ fixed in Pangolin 1.27.0 · no CVE yet</div>
+  </a>
+
+  <a class="post" href="https://brickell-tech.com/blog/kestra-context-path-auth-bypass-ghsa-f9fr-gp36-h528">
+    <div class="meta">
+      <span class="tag">GHSA-f9fr-gp36-h528</span>
+      <span>Kestra</span>
+      <span class="sev">8.1 High (CVSS 3.1)</span>
+      <span>2026-11-18</span>
+    </div>
+    <h3>Prefix not found: pre-auth RCE in Kestra behind a context path</h3>
+    <p>Kestra's basic-auth filter only authenticated requests whose path started with /api/v1. With the documented micronaut.server.context-path set, no request path does, so anyone could create a flow with a shell task and run it.</p>
+    <div class="cred">→ fixed in Kestra 2.0.8 and 1.3.45 · no CVE yet</div>
+  </a>
+
+  <a class="post" href="https://brickell-tech.com/blog/openhab-sonos-binding-xxe-ghsa-vcqg-wx36-5j6j">
+    <div class="meta">
+      <span class="tag">GHSA-vcqg-wx36-5j6j</span>
+      <span>openHAB</span>
+      <span class="sev">XXE · Medium (not scored)</span>
+      <span>2026-11-18</span>
+    </div>
+    <h3>One parser out of eleven: unauthenticated XXE in openHAB's Sonos binding</h3>
+    <p>A 2021 XXE fix hardened one of the Sonos binding's eleven XML parsers. Another one parses the descriptor of any LAN device that claims to be a Sonos speaker, during background discovery and with no login, which gives SSRF and one-line file reads.</p>
+    <div class="cred">→ fixed in openHAB 5.2.5 · no CVE yet</div>
+  </a>
+
   <a class="post" href="https://brickell-tech.com/blog/immich-oauth-state-cookie-account-takeover-ghsa-7j23-rprg-3g5q">
     <div class="meta">
       <span class="tag">GHSA-7j23-rprg-3g5q</span>
