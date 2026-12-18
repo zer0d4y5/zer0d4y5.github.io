@@ -5,6 +5,7 @@ Security research by Elias Hasas ([@zer0d4y5](https://github.com/zer0d4y5)).
 The write-ups are published on the [Brickell Technologies blog](https://brickell-tech.com/blog). This site
 is a link page, and the old post URLs redirect to the matching articles there.
 
+- [CVE-2026-122311: A Namespaced Kyverno Policy Could Take Over the Cluster](https://brickell-tech.com/blog/kyverno-namespaced-cel-policy-path-traversal-cve-2026-122311)
 - [Plus One: Extra Kubernetes Groups in Liqo Peering Certificates (GHSA-rcxf-p9vr-pqpq)](https://brickell-tech.com/blog/liqo-csr-extra-groups-ghsa-rcxf-p9vr-pqpq)
 - [Double Booked: Two Pangolin Organizations, One Hostname (GHSA-w92q-9g55-f4r2)](https://brickell-tech.com/blog/pangolin-cross-org-hostname-collision-ghsa-w92q-9g55-f4r2)
 - [Prefix Not Found: Pre-Auth RCE in Kestra Behind a Context Path (GHSA-f9fr-gp36-h528)](https://brickell-tech.com/blog/kestra-context-path-auth-bypass-ghsa-f9fr-gp36-h528)

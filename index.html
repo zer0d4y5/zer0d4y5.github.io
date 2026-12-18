@@ -109,6 +109,18 @@
 
   <h2>Write-ups</h2>
 
+  <a class="post" href="https://brickell-tech.com/blog/kyverno-namespaced-cel-policy-path-traversal-cve-2026-122311">
+    <div class="meta">
+      <span class="tag">CVE-2026-122311</span>
+      <span>Kyverno</span>
+      <span class="sev">CWE-22 · 9.9 Critical (CVSS 3.1)</span>
+      <span>2026-12-18</span>
+    </div>
+    <h3>A namespaced Kyverno policy could take over the cluster</h3>
+    <p>Kyverno pinned namespaced CEL policies to their own namespace, but the resource argument of resource.get() and resource.post() went to client-go unchecked, and its ".." segments rewrote the request path. A tenant who could create a NamespacedValidatingPolicy could read and write any object as the admission controller, including a webhook for the whole cluster.</p>
+    <div class="cred">→ fixed in Kyverno 1.19.2 · GHSA-4pqm-wqq6-h9q2</div>
+  </a>
+
   <a class="post" href="https://brickell-tech.com/blog/liqo-csr-extra-groups-ghsa-rcxf-p9vr-pqpq">
     <div class="meta">
       <span class="tag">GHSA-rcxf-p9vr-pqpq</span>
